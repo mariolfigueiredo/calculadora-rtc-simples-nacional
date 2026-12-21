@@ -2,6 +2,10 @@ application:
   db:
     filename: calculadora-pro.db
 
+# O controle de acesso tem teste próprio (ControleAcessoTest).
+acesso:
+  exigir-chave: false
+
 spring:
   application:
     name: api-simples-nacional

@@ -113,7 +113,7 @@ app:
     allowed-origins: ${APP_CORS_ALLOWED_ORIGINS:http://localhost:4200}
     allowed-origin-patterns: ${APP_CORS_ALLOWED_ORIGIN_PATTERNS:}
     allowed-methods: GET, POST, OPTIONS
-    allowed-headers: Content-Type, Authorization
+    allowed-headers: Content-Type, Authorization, X-API-Key
     allow-credentials: false
     max-age: "3600s"
 
