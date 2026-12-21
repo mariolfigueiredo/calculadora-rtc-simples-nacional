@@ -27,6 +27,15 @@ Todos os caminhos começam com `http://localhost:8082/api`. A lista completa, co
 | Informações de versão da aplicação, da base de dados e do ambiente | `GET /versao` |
 | Status da versão no perfil offline, comparado à instalação online | `GET /versao/status` (somente perfil `offline`) |
 
+**As chamadas exigem chave de acesso**, no cabeçalho `X-API-Key`. Ficam abertos só o Swagger e `/health`. Depois de gerar o JAR, na raiz do projeto:
+
+```bash
+java -jar target/api-simples-nacional.jar chave criar NOME
+java -jar target/api-simples-nacional.jar chave listar
+java -jar target/api-simples-nacional.jar chave revogar NOME
+```
+
+A chave aparece uma única vez, ao ser criada. Criar e revogar valem sem reiniciar. As chaves ficam em `calculadora/acessos.properties` (muda pela variável `ACESSO_ARQUIVO`), que guarda só o hash de cada uma. Para uso no próprio computador, `ACESSO_EXIGIR_CHAVE=false` desliga a exigência. Ao publicar, use HTTPS.
 
 ---
 

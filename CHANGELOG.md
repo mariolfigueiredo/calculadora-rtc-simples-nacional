@@ -5,6 +5,14 @@ Todas as mudanças notáveis neste projeto serão documentadas neste arquivo.
 O formato é baseado em [Mantenha um Changelog](https://keepachangelog.com/pt-BR/1.1.0/),
 e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [Não publicado]
+
+### Adicionado
+
+- Controle de acesso por chave, criada e revogada pelo comando `chave` (ver `README.md`).
+  **O que muda para quem integra**: toda chamada precisa do cabeçalho `X-API-Key`; sem ele, HTTP 401.
+  `ACESSO_EXIGIR_CHAVE=false` mantém o comportamento anterior, para uso no próprio computador
+
 ## [1.0.2] - 2026-11-18
 
 ### Modificado

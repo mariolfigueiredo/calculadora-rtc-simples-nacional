@@ -43,7 +43,7 @@ public class CorsConfig {
         config.setAllowedMethods(
                 orDefault(properties.allowedMethods(), List.of("GET", "POST", "OPTIONS")));
         config.setAllowedHeaders(
-                orDefault(properties.allowedHeaders(), List.of("Content-Type", "Authorization")));
+                orDefault(properties.allowedHeaders(), List.of("Content-Type", "Authorization", "X-API-Key")));
 
         if (properties.exposedHeaders() != null && !properties.exposedHeaders().isEmpty()) {
             config.setExposedHeaders(properties.exposedHeaders());

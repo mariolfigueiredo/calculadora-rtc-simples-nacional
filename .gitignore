@@ -25,3 +25,7 @@ replay_pid*
 
 # Build
 .mirror-manifest
+
+
+# Chaves de acesso
+/calculadora/acessos.properties
